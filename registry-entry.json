@@ -1,0 +1,9 @@
+{
+  "fmt": {
+    "git": "https://github.com/FyzzX-999/cplus-fmt.git",
+    "version": "1.0.0",
+    "commit": "GANTI_DENGAN_HASH_GIT_REV_PARSE_HEAD",
+    "entry": "fmt.cp"
+  }
+}
+
